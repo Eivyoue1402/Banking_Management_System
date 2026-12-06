@@ -1,0 +1,4 @@
+ACC-1001|Savings|1332.5|2026-12-03T12:41:49.782266|CUST-101|Sokha Dara|012-345-678|sokha.dara@email.com|Phnom Penh|50.0|0.025
+ACC-1002|Current|1000.0|2026-12-03T12:41:49.785336|CUST-102|Bopha Chan|077-889-900|bopha.chan@email.com|Siem Reap|500.0|0
+ACC-1003|Savings|717.5|2026-12-03T12:41:49.785730|CUST-103|Visal Kem|096-456-123|visal.kem@email.com|Battambang|50.0|0.025
+ACC-1004|Savings|3850.0|2026-12-03T12:44:24.975413|CUST-104|Kim Jennie|012321415|jennie12@gmail.com|Seoul, Koea|50.0|0.025
